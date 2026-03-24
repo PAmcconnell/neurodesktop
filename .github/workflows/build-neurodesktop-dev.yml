@@ -149,7 +149,7 @@ jobs:
       - name: Pull container image
         run: docker pull $IMAGEID:latest
       - name: Scan container image
-        uses: aquasecurity/trivy-action@0.14.0
+        uses: aquasecurity/trivy-action@0.35.0
         with:
           image-ref: ${{ env.IMAGEID }}:latest
           format: table
